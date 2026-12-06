@@ -37,3 +37,4 @@ scripts/
 # Environment variables
 .env
 secret.json
+*.zip
